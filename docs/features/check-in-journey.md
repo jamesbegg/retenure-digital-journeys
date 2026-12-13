@@ -46,14 +46,14 @@ The original canvas is lost. Its replacement, [Digital check-in flows](https://c
 - A FactCard of what we hold comes first when we hold data.
 
 **FactCard (C2, C5):**
-- A title (a person or a topic), then rows with the label on the left and the value on the right, separated by thin dividers.
+- A title (a person or a topic), then rows separated by thin dividers. Each row stacks: the label in bold, the value under it, at every width (user decision, 2026-12-13).
 - Two buttons: "Make a change" (secondary) and "Confirm" (primary).
 - Make a change turns the rows into TextFields, plus an optional "Anything I should know?" field, with Cancel and Save.
 - Once confirmed, it shows a Confirmed badge and a "Make a change" link.
 
 **Check your answers (C10):**
 - One card per section, title inside the card.
-- Rows of question and answer with dividers: stacked on a phone, question left and answer right on desktop.
+- Rows of question and answer with dividers, stacked like the FactCard at every width.
 - "Make a change" at the bottom of each card goes back to that section.
 - A "Send to <adviser>" button.
 
