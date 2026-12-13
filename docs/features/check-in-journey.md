@@ -2,6 +2,8 @@
 
 Builds the client side of `docs/features/questions-engine.md` from the user's approved design on the "Digital check-in flows" canvas (row 2: C0 to C12, and the desktop D- boards). The design gate is passed: the user approved these boards and said build (2026-11-22).
 
+The original canvas is lost. Its replacement, [Digital check-in flows](https://claude.ai/artifact/4cJawEn1GoFWhw4XUrtPnc), holds captures of the built app from develop 1afc7d0 (13 Dec 2026): client phone screens C0 to C12, desktop D- screens and the `projects/ui` component library. The design summary below was written from the original.
+
 ## Scope
 
 1. **Questions on screen** (`@retenure/ui`):
