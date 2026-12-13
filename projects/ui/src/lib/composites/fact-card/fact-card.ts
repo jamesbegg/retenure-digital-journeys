@@ -26,7 +26,6 @@ import { nextId } from '../../utils/id';
   templateUrl: './fact-card.html',
   styleUrl: './fact-card.scss',
   providers: [provideValueAccessor(() => FactCard)],
-  host: { '[attr.data-variant]': 'variant()' },
 })
 export class FactCard implements ControlValueAccessor {
   readonly heading = input.required<string>();
